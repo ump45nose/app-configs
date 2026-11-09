@@ -1,0 +1,4 @@
+interface:
+  display_name: "nas 网页预览交付"
+  short_description: "将 HTML 设计预览交付到 nas 局域网固定入口，后续刷新即可查看修改"
+  default_prompt: "使用 $nas-web-preview-delivery 将本次 HTML 预览交付到 nas 的固定网页入口。"
