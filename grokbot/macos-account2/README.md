@@ -7,16 +7,16 @@
 ## 原理与前提
 
 - Grok Bot 已安装到 `/Applications/Grok Bot.app`，能够正常启动。
-- `--user-data-dir` 指向 `$HOME/Library/Application Support/Grok Bot-Account2`。
+- `SAND_USER_DATA_DIR` 与 `--user-data-dir` 指向 `$HOME/Library/Application Support/Grok Bot-Account2`。
 - `SAND_DATA_ROOT` 指向上述目录下的 `sand-data`。
-- 两个参数应同时保留，每次副号启动都使用相同的目录。`$HOME` 会按当前 Mac 登录用户展开，不需要写死用户名。
+- 三个参数应同时保留，每次副号启动都使用相同的目录。`$HOME` 会按当前 Mac 登录用户展开，不需要写死用户名。
 - 原版应用仍可用于主号。把原版 Grok Bot 图标直接留在 Dock，不会保存这次启动时的环境变量和命令行参数。
 
-已验证双登录的原始命令：
+双实例启动命令（1.3.0 需要显式设置 `SAND_USER_DATA_DIR`，否则会被主实例锁拦截）：
 
 ```zsh
 PROFILE="$HOME/Library/Application Support/Grok Bot-Account2"
-SAND_DATA_ROOT="$PROFILE/sand-data" "/Applications/Grok Bot.app/Contents/MacOS/Grok Bot" --user-data-dir="$PROFILE"
+SAND_USER_DATA_DIR="$PROFILE" SAND_DATA_ROOT="$PROFILE/sand-data" "/Applications/Grok Bot.app/Contents/MacOS/Grok Bot" --user-data-dir="$PROFILE"
 ```
 
 启动脚本在此基础上检查可执行文件、创建目录，并使用 `nohup` 后台运行。它不修改应用包、签名、隔离属性或自动更新设置。

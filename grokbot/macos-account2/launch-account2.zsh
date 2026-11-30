@@ -15,5 +15,5 @@ mkdir -p "$PROFILE/sand-data"
 
 # 后台运行并断开标准输入/输出，让 Automator 启动后可以退出。
 # 已打开副号时请切换到已有窗口；此脚本不负责查重或激活窗口。
-/usr/bin/nohup /usr/bin/env SAND_DATA_ROOT="$PROFILE/sand-data" \
+/usr/bin/nohup /usr/bin/env SAND_USER_DATA_DIR="$PROFILE" SAND_DATA_ROOT="$PROFILE/sand-data" \
   "$BINARY" --user-data-dir="$PROFILE" </dev/null >/dev/null 2>&1 &
