@@ -31,3 +31,18 @@ command = "python3 scripts/max-git.py merge"
 name = "清理已合并任务"
 icon = "tool"
 command = "python3 scripts/max-git.py clean"
+
+[[actions]]
+name = "任务摘要"
+icon = "tool"
+command = "python3 scripts/max-git.py summary"
+
+[[actions]]
+name = "恢复未完成操作"
+icon = "tool"
+command = "python3 scripts/max-git.py recover"
+
+[[actions]]
+name = "运行任务验证"
+icon = "debug"
+command = "python3 scripts/max-git.py verify"

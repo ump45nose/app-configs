@@ -12,9 +12,10 @@
     {
       "source": "README.md",
       "stored_at": "root/README.md",
-      "sha256": "4cc6e7ed9f258ce54141fed2d7f3673d421e2d34cda69c42d32259bc20b48693",
+      "sha256": "ba5e7f14eb4e89dd51df0fb54b013241c079dc7a6e16a0581cae3b7691fa72fb",
       "source_sha256": "4cc6e7ed9f258ce54141fed2d7f3673d421e2d34cda69c42d32259bc20b48693",
-      "redacted": false
+      "redacted": false,
+      "archive_modified": true
     },
     {
       "source": ".gitignore",
@@ -33,27 +34,31 @@
     {
       "source": ".codex/environments/environment.toml",
       "stored_at": "root/.codex/environments/environment.toml",
-      "sha256": "d00a90e34a9d8da5d6d650f51397b0d7e6329687956e6c65e8b01f848df8bd48",
+      "sha256": "2f8780f7ce21ae5b4a588fdeab02f2d388ccb01fd62db807b7b5fdc388370014",
       "source_sha256": "d00a90e34a9d8da5d6d650f51397b0d7e6329687956e6c65e8b01f848df8bd48",
-      "redacted": false
+      "redacted": false,
+      "archive_modified": true
     },
     {
       "source": "scripts/max-git.py",
       "stored_at": "root/scripts/max-git.py",
-      "sha256": "07dc8a6d1cc8da741f4f40f0b0cd3795d3cfe90bd74b2efacac3b726c1f251cc",
+      "sha256": "011b53cfe633e910304e1b077f9f2d0d8c413f816ae643856ddfe055b2891870",
       "source_sha256": "07dc8a6d1cc8da741f4f40f0b0cd3795d3cfe90bd74b2efacac3b726c1f251cc",
-      "redacted": false
+      "redacted": false,
+      "archive_modified": true
     },
     {
       "source": "tests/test_max_git.py",
       "stored_at": "root/tests/test_max_git.py",
-      "sha256": "f785244d5bd008b4a555bae467280409ac937b634eefff1479c2e8034582e2ff",
+      "sha256": "e13a0e078ee79d2d9f09450940f7307994d5ef8be948d146f82ec7f317ec01dd",
       "source_sha256": "f785244d5bd008b4a555bae467280409ac937b634eefff1479c2e8034582e2ff",
-      "redacted": false
+      "redacted": false,
+      "archive_modified": true
     }
   ],
   "notes": [
     "Only workspace configuration and tooling are archived; child repository source and Git metadata are excluded.",
-    "Private Git and Jenkins hosts are replaced with example.invalid placeholders."
+    "Private Git and Jenkins hosts are replaced with example.invalid placeholders.",
+    "Issue #1 modified marked files in this archive after capture; source_revision, snapshot_date and source_sha256 describe historical capture, not a new machine snapshot or deployment."
   ]
 }
